@@ -36,6 +36,7 @@ A high-performance, multiplayer code editor from the creators of Atom and Tree-s
 ## Configuration Examples
 
 - [Default `settings.json`](./examples/default-settings.json) - A comprehensive file with all default settings to use as a reference.
+- [GreenPT model settings](https://gist.github.com/robertkeus/5f0f2c7f4d9d4c8d4c719846d5574ed2) - Configure two OpenAI-compatible models with separate output limits and a shared API key in Zed.
 - [joelazar's configuration](https://github.com/joelazar/dotfiles/tree/main/dot_config/zed) - joelazar's Zed configuration, keymaps configured to be similar to LazyVim
 
 ## Extensions
